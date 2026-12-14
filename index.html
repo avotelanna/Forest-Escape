@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Forest Escape — загородный отдых в уютных домиках среди природы.">
+
+    <title>Forest Escape — отдых на природе</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">
+            <span class="logo-icon">✳</span>
+            <span>forest escape</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="#houses">Домики</a>
+            <a href="#about">О месте</a>
+            <a href="#bookings">Мои брони</a>
+        </nav>
+
+        <a href="#houses" class="header-button">
+            Выбрать домик
+            <span>↗</span>
+        </a>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">МЕСТО ДЛЯ ТВОЕГО ОТДЫХА</p>
+
+                <h1>
+                    Найди свой<br>
+                    <span>домик в лесу</span>
+                </h1>
+
+                <p class="hero-description">
+                    Отдохни от городской суеты, насладись тишиной
+                    природы и проведи время там, где хочется остаться.
+                </p>
+
+                <a href="#houses" class="hero-button">
+                    Найти домик
+                    <span>↓</span>
+                </a>
+
+                <div class="hero-note">
+                    <span class="note-icon">✳</span>
+                    <span>8 уютных домиков среди природы</span>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-label">
+                    <span>01 / 08</span>
+                    <span>Forest living</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro" id="about">
+            <div class="intro-number">01 — FOREST ESCAPE</div>
+
+            <div class="intro-content">
+                <h2>Ближе к природе.<br>Ближе к себе.</h2>
+
+                <p>
+                    Небольшой загородный посёлок у озера,
+                    окружённый хвойным лесом. Выбирай место,
+                    которое подходит именно тебе.
+                </p>
+            </div>
+        </section>
+
+        <section class="houses-section" id="houses">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">ТВОЁ МЕСТО ДЛЯ ОТДЫХА</p>
+                    <h2>Выбери свой домик</h2>
+                    <p>Изучи посёлок и найди идеальное место для отдыха.</p>
+                </div>
+
+                <div class="houses-count">
+                    <strong>08</strong>
+                    <span>домиков</span>
+                </div>
+            </div>
+
+            <div class="booking-layout">
+
+                <div class="map-column">
+
+                    <div class="map-top">
+                        <div>
+                            <h3>Карта посёлка</h3>
+                            <p>Нажми на домик, чтобы узнать подробнее</p>
+                        </div>
+
+                        <span class="map-status">● Интерактивная карта</span>
+                    </div>
+
+                    <div id="house-map" class="house-map">
+                        <!-- Схема посёлка появится через JavaScript -->
+                    </div>
+
+                    <div class="map-legend">
+                        <span><i class="legend-free"></i> Свободен</span>
+                        <span><i class="legend-selected"></i> Выбран</span>
+                        <span><i class="legend-busy"></i> Занят</span>
+                    </div>
+
+                </div>
+
+                <aside class="filters-panel">
+                    <h3>Найди подходящий дом</h3>
+
+                    <div class="filter-group">
+                        <label for="guests-filter">Количество гостей</label>
+
+                        <select id="guests-filter">
+                            <option value="1">От 1 гостя</option>
+                            <option value="2">От 2 гостей</option>
+                            <option value="3">От 3 гостей</option>
+                            <option value="4">От 4 гостей</option>
+                            <option value="5">От 5 гостей</option>
+                            <option value="6">От 6 гостей</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="price-filter">
+                            Максимальная цена за ночь
+                        </label>
+
+                        <select id="price-filter">
+                            <option value="10000">Любая цена</option>
+                            <option value="3000">До 3 000 ₽</option>
+                            <option value="4000">До 4 000 ₽</option>
+                            <option value="5000">До 5 000 ₽</option>
+                            <option value="6000">До 6 000 ₽</option>
+                        </select>
+                    </div>
+
+                    <button id="reset-filters" class="reset-button">
+                        Сбросить фильтры
+                    </button>
+
+                    <div class="filter-tip">
+                        <span>✳</span>
+                        <p>Выбирай домик на карте или в списке ниже.</p>
+                    </div>
+                </aside>
+
+            </div>
+
+            <div class="house-list-section">
+                <div class="list-heading">
+                    <h3>Все домики</h3>
+                    <span id="houses-result">8 вариантов</span>
+                </div>
+
+                <div id="house-list" class="house-list">
+                    <!-- Карточки появятся через JavaScript -->
+                </div>
+            </div>
+
+            <section id="house-details" class="house-details">
+                <div class="empty-selection">
+                    <span>✳</span>
+                    <h3>Выбери свой домик</h3>
+                    <p>Нажми на любой свободный дом на карте или в списке.</p>
+                </div>
+            </section>
+
+        </section>
+
+        <section class="bookings-section" id="bookings">
+            <div class="bookings-heading">
+                <div>
+                    <p class="eyebrow">ТВОИ ПЛАНЫ</p>
+                    <h2>Мои бронирования</h2>
+                    <p>Здесь будут храниться выбранные тобой домики.</p>
+                </div>
+            </div>
+
+            <div id="my-bookings" class="my-bookings">
+                <p class="bookings-empty">
+                    Пока у тебя нет бронирований.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#" class="logo">
+            <span class="logo-icon">✳</span>
+            <span>forest escape</span>
+        </a>
+
+        <p>Место, куда хочется возвращаться.</p>
+
+        <span>© 2026 Forest Escape</span>
+    </footer>
+
+    <div class="demo-notice">
+        Учебное демо: бронирования сохраняются только в этом браузере.
+    </div>
+
+</body>
+</html>
